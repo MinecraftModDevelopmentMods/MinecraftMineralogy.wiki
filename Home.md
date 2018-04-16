@@ -9,39 +9,39 @@ In addition to being able to use them in place of cobblestone in existing recipe
 
 ## Rock Types
 ### Igneous
-Andesite
-Basalt (iron pick)
-Diorite
-Granite (stone pick)
-Pumice
-Rhyolite
-Pegmatite
+* Andesite
+* Basalt (iron pick)
+* Diorite
+* Granite (stone pick)
+* Pumice
+* Rhyolite
+* Pegmatite
 
 ### Sedimentary
-Shale
-Conglomerate
-Dolomite (stone pick)
-Limestone
-Chert
+* Shale
+* Conglomerate
+* Dolomite (stone pick)
+* Limestone
+* Chert
 
 ### Metamorphic
-Slate
-Schist (stone pick)
-Gneiss (stone pick)
+* Slate
+* Schist (stone pick)
+* Gneiss (stone pick)
 
 ## Ore
-Nitrate Ore
-Phosphorous Ore
-Sulphur Ore
+* Nitrate Ore
+* Phosphorous Ore
+* Sulphur Ore
 
 ## Minerals
-Gypsum
+* Gypsum
 
 ## Dirt
-Saprolite
+* Saprolite
 
 ## Items
-Drywall
+* Drywall
 
 ## Screenshots
 A house/temple made with polished rocks:
