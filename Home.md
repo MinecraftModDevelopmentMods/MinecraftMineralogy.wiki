@@ -1,59 +1,47 @@
-# Mineralogy
+# Minecraft Mineralogy Documentation
 
-![](https://github.com/MinecraftModDevelopmentMods/WikiResources/blob/master/Mineralogy/MineralogyMain.png)
+Minecraft Mineralogy replaces ordinary underground stone with a large
+catalogue of recognisable rocks. Those rocks form broad underground geology
+and can be used for matching building blocks, furnaces, lighting, and other
+materials.
 
-## Summary
-The Minecraft Mineralogy mod replaces the generic underground stone with real-world examples, the underground world has geological "biomes" of either sedimentary, igneous, or metamorphic rocks. 
+## Choose the documentation for your version
 
-In addition to being able to use them in place of cobblestone in existing recipes, they can be used following a normal recipe pattern to construct slabs, stairs and walls, in addition to this brickwork may be crafted by placing the stone in a 2x2 grid, stone may be polished by placing with sand in the crafting grid, the polished stones may also be converted to brickwork, and finally these refined block types may also in turn be used to craft slabs, stairs and walls.
+### Mineralogy 6: current documentation
 
-## Rock Types
-### Igneous
-* Andesite
-* Basalt (iron pick)
-* Diorite
-* Granite (stone pick)
-* Pumice
-* Rhyolite
-* Pegmatite
+Mineralogy 6 supplies the geological content and always uses MMD OreSpawn 4
+for world generation. Mineralogy owns the rocks, blocks, recipes, fluids,
+textures, tags, and saved-block compatibility. OreSpawn owns formations,
+geomes, ore and fluid placement, world profiles, and the world-generation
+screens.
 
-### Sedimentary
-* Shale
-* Conglomerate
-* Dolomite (stone pick)
-* Limestone
-* Chert
+**[Start with the Mineralogy 6 documentation](Mineralogy-6)**
 
-### Metamorphic
-* Slate
-* Schist (stone pick)
-* Gneiss (stone pick)
+- New player or server owner: [Player and Server Guide](Mineralogy-6-Player-and-Server-Guide)
+- Understanding the underground: [Rocks, Geomes, and Formations](Mineralogy-6-Rocks-Geomes-and-Formations)
+- Learning what the mod adds: [Building and Crafting](Mineralogy-6-Building-and-Crafting)
+- Setting up a modpack: [Modpack Guide](Mineralogy-6-Modpack-Guide)
+- Solving a problem: [Troubleshooting](Mineralogy-6-Troubleshooting)
 
-## Ore
-* Nitrate Ore
-* Phosphorous Ore
-* Sulphur Ore
+Use the CurseForge Files tab to select Mineralogy and OreSpawn builds that
+match your Minecraft and Forge version.
 
-## Minerals
-* Gypsum
+### Mineralogy 5 and earlier: legacy documentation
 
-## Dirt
-* Saprolite
+Older Mineralogy releases contain their own generation systems and use
+different configuration files. Keep using the documentation and files that
+match the installed release.
 
-## Items
-* Drywall
+**[Open the legacy Mineralogy overview](Legacy-Mineralogy-Overview)**
 
-## Screenshots
-A house/temple made with polished rocks:
-![](https://github.com/MinecraftModDevelopmentMods/WikiResources/blob/master/Mineralogy/MineralogyTemple.png)
+The original wiki text, screenshots, and historical texture-pack links remain
+available from the legacy section.
 
-An evil shrine made of stair and slab blocks:
-![](https://github.com/MinecraftModDevelopmentMods/WikiResources/blob/master/Mineralogy/MineralogyShrine.png)
+## Project links
 
-Screenshot from user Grimmliberty:
-![](https://github.com/MinecraftModDevelopmentMods/WikiResources/blob/master/Mineralogy/MineralogyScenery.png)
-
-Caving with Minecraft Mineralogy:
-![](https://github.com/MinecraftModDevelopmentMods/WikiResources/blob/master/Mineralogy/MineralogyCave.png)
-
-![](https://github.com/MinecraftModDevelopmentMods/WikiResources/blob/master/Mineralogy/MineralogyChasm.png)
+- [Download Minecraft Mineralogy on CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecraft-mineralogy)
+- [Read the MMD project overview](https://mc.moddev.zone/docs/minecraft-mineralogy)
+- [Browse the canonical source](https://github.com/MinecraftModDevelopmentMods/MinecraftMineralogy)
+- [Report an issue](https://github.com/MinecraftModDevelopmentMods/MinecraftMineralogy/issues)
+- [Join the MMD Discord](https://discord.moddev.zone)
+- [Read the OreSpawn wiki](https://github.com/MinecraftModDevelopmentMods/OreSpawn/wiki)
