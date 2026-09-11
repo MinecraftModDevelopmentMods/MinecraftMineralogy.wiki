@@ -15,11 +15,12 @@
 - [Developer guide](Mineralogy-6-Developer-Guide)
 - [World upgrades](Mineralogy-6-World-Upgrades)
 - [Troubleshooting](Mineralogy-6-Troubleshooting)
+- [Classic texture packs](Mineralogy-Classic-Texture-Packs)
 
 **Legacy Mineralogy**
 
 - [Legacy overview](Legacy-Mineralogy-Overview)
-- [Screenshots and texture packs](Legacy-Screenshots-and-Texture-Packs)
+- [Screenshots and legacy texture packs](Legacy-Screenshots-and-Texture-Packs)
 
 **Project links**
 

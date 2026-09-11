@@ -58,6 +58,9 @@ the Mineralogy 6 default textures.
 
 These downloads are for the named legacy Minecraft versions.
 
+For Minecraft 1.13.2 through 26.2, use the maintained
+[Mineralogy Classic Texture Packs](Mineralogy-Classic-Texture-Packs).
+
 | Minecraft version | 16x | 32x | 64x | 128x |
 | --- | --- | --- | --- | --- |
 | 1.10 | [16x](https://github.com/MinecraftModDevelopmentMods/WikiResources/raw/master/Mineralogy/Mineralogy_x16.zip) | [32x](https://github.com/MinecraftModDevelopmentMods/WikiResources/raw/master/Mineralogy/Mineralogy_x32.zip) | [64x](https://github.com/MinecraftModDevelopmentMods/WikiResources/raw/master/Mineralogy/Mineralogy_x64.zip) | [128x](https://github.com/MinecraftModDevelopmentMods/WikiResources/raw/master/Mineralogy/Mineralogy_x128-hotfix3.zip) |
